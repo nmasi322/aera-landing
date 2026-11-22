@@ -19,7 +19,7 @@ export const faqs: Faq[] = [
 	},
 	{
 		q: 'How do I know my driver is legit?',
-		a: 'Every driver’s ID, licence and car papers are checked, and their car is inspected in person before they can come pick you up. At pickup, you give them your 4-digit trip PIN so you know it’s the right car.'
+		a: 'Every driver’s personal ID and car papers are verified before they can come pick you up. At pickup, you give them your 4-digit trip PIN so you know it’s the right car.'
 	},
 	{
 		q: 'How much do drivers keep?',

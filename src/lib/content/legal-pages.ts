@@ -81,7 +81,7 @@ export const termsPage: LegalPage = {
 			blocks: [
 				{
 					type: 'p',
-					text: 'Drivers on Aera are independent and have been checked by us: ID, licence, car papers and an in-person car inspection. aera keeps a 15% commission on each fare and drivers keep 85%.'
+					text: 'Drivers on Aera are independent and have been verified by us: personal ID and car papers. aera keeps a 15% commission on each fare and drivers keep 85%.'
 				}
 			]
 		},

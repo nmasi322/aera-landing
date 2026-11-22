@@ -72,7 +72,7 @@
 		{
 			icon: 'shield-check',
 			title: 'Safety first',
-			body: "Verified drivers and inspected cars, trip sharing and a safety team that's just a tap away."
+			body: "Verified drivers, trip sharing and a safety team that's just a tap away."
 		},
 		{
 			icon: 'handshake',

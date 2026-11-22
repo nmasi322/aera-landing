@@ -27,7 +27,7 @@
 		{
 			icon: 'identification-card',
 			title: 'Verified drivers',
-			body: 'ID, licence and car papers are verified, and every car is inspected in person before it comes to pick you.',
+			body: 'Every driver’s personal ID and car papers are verified before they come to pick you.',
 			screen: TripPinScreen,
 			shot: 'The aera app at pickup, showing the car’s plate number and the rider’s four-digit trip PIN',
 			crop: 430,

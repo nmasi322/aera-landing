@@ -8,8 +8,7 @@
 
 	const steps = [
 		{ title: 'Apply in the app', body: "It's the same app as your rides. Just switch to Driver." },
-		{ title: 'We check your papers', body: 'We review your ID, licence and car papers.' },
-		{ title: 'Quick car inspection', body: 'Book a slot for your car to be inspected.' },
+		{ title: 'We verify your papers', body: 'We verify your personal ID and car papers.' },
 		{ title: 'Go online', body: 'Accept trips when you want, and take home 85% of every trip.' }
 	];
 </script>

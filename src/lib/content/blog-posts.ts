@@ -81,7 +81,7 @@ export const posts: Post[] = [
 		slug: 'how-we-check-every-driver',
 		title: 'How we check every driver before they drive',
 		excerpt:
-			'ID, licence, car papers and an in-person car inspection. What we look at, and why it takes a few steps.',
+			'Personal ID and car papers, verified. What we look at, and why it takes a few steps.',
 		category: 'Safety',
 		date: '16 Nov 2026',
 		image: 'Safety photo'

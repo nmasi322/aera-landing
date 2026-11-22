@@ -57,11 +57,6 @@ export const driverTopics: HelpTopic[] = [
 		summary: 'Uploading, expiry reminders, what gets rejected'
 	},
 	{
-		icon: 'wrench',
-		title: 'Car inspection',
-		summary: 'Booking a slot, what we check, re-inspection'
-	},
-	{
 		icon: 'car-profile',
 		title: 'Trips and cancellations',
 		summary: 'Accepting trips, trip PINs, no-shows'
