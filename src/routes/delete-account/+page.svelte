@@ -48,7 +48,7 @@
 	];
 
 	/** The address the privacy policy gives for data requests. */
-	const email = 'legal@getaera.co';
+	const email = 'support@getaera.co';
 	const mailto = `mailto:${email}?subject=${encodeURIComponent('Delete my Aera account')}&body=${encodeURIComponent('Please delete my Aera account.\n\nPhone number on the account: ')}`;
 </script>
 

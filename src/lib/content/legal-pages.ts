@@ -131,7 +131,7 @@ export const termsPage: LegalPage = {
 			blocks: [
 				{
 					type: 'p',
-					text: 'Questions about these terms? Message us in the app or email legal@getaera.co.'
+					text: 'Questions about these terms? Message us in the app or email support@getaera.co.'
 				}
 			]
 		}
@@ -245,7 +245,7 @@ export const privacyPage: LegalPage = {
 			blocks: [
 				{
 					type: 'p',
-					text: 'You can ask to see, correct, download or delete your data, or object to how we use it. Message us in the app or email legal@getaera.co. You can also complain to the Nigeria Data Protection Commission.'
+					text: 'You can ask to see, correct, download or delete your data, or object to how we use it. Message us in the app or email support@getaera.co. You can also complain to the Nigeria Data Protection Commission.'
 				}
 			]
 		},
@@ -265,7 +265,7 @@ export const privacyPage: LegalPage = {
 			nav: 'Contact',
 			heading: '9. Contact',
 			blocks: [
-				{ type: 'p', text: 'Our data protection officer can be reached at legal@getaera.co.' }
+				{ type: 'p', text: 'Our data protection officer can be reached at support@getaera.co.' }
 			]
 		}
 	]
