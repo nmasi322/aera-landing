@@ -43,7 +43,8 @@
 			key: 'legal',
 			items: [
 				{ label: 'Privacy policy', href: '/privacy' },
-				{ label: 'Terms of use', href: '/terms' }
+				{ label: 'Terms of use', href: '/terms' },
+				{ label: 'Delete your account', href: '/delete-account' }
 			]
 		}
 	]);

@@ -5,6 +5,7 @@
  * through `icon.svelte` and stays size- and weight-consistent.
  */
 import AppleLogoIcon from 'phosphor-svelte/lib/AppleLogoIcon';
+import ArchiveIcon from 'phosphor-svelte/lib/ArchiveIcon';
 import ArrowLeftIcon from 'phosphor-svelte/lib/ArrowLeftIcon';
 import ArrowRightIcon from 'phosphor-svelte/lib/ArrowRightIcon';
 import ArrowUpRightIcon from 'phosphor-svelte/lib/ArrowUpRightIcon';
@@ -19,6 +20,7 @@ import CheckIcon from 'phosphor-svelte/lib/CheckIcon';
 import ClockIcon from 'phosphor-svelte/lib/ClockIcon';
 import CreditCardIcon from 'phosphor-svelte/lib/CreditCardIcon';
 import DeviceMobileIcon from 'phosphor-svelte/lib/DeviceMobileIcon';
+import EnvelopeSimpleIcon from 'phosphor-svelte/lib/EnvelopeSimpleIcon';
 import FilesIcon from 'phosphor-svelte/lib/FilesIcon';
 import GaugeIcon from 'phosphor-svelte/lib/GaugeIcon';
 import GooglePlayLogoIcon from 'phosphor-svelte/lib/GooglePlayLogoIcon';
@@ -47,6 +49,7 @@ import SirenIcon from 'phosphor-svelte/lib/SirenIcon';
 import StarIcon from 'phosphor-svelte/lib/StarIcon';
 import SteeringWheelIcon from 'phosphor-svelte/lib/SteeringWheelIcon';
 import TagIcon from 'phosphor-svelte/lib/TagIcon';
+import TrashIcon from 'phosphor-svelte/lib/TrashIcon';
 import UserCircleIcon from 'phosphor-svelte/lib/UserCircleIcon';
 import UserIcon from 'phosphor-svelte/lib/UserIcon';
 import UsersIcon from 'phosphor-svelte/lib/UsersIcon';
@@ -61,6 +64,7 @@ import XLogoIcon from 'phosphor-svelte/lib/XLogoIcon';
 
 export const icons = {
 	'apple-logo': AppleLogoIcon,
+	archive: ArchiveIcon,
 	'arrow-left': ArrowLeftIcon,
 	'arrow-right': ArrowRightIcon,
 	'arrow-up-right': ArrowUpRightIcon,
@@ -75,6 +79,7 @@ export const icons = {
 	clock: ClockIcon,
 	'credit-card': CreditCardIcon,
 	'device-mobile': DeviceMobileIcon,
+	'envelope-simple': EnvelopeSimpleIcon,
 	files: FilesIcon,
 	gauge: GaugeIcon,
 	'google-play-logo': GooglePlayLogoIcon,
@@ -103,6 +108,7 @@ export const icons = {
 	star: StarIcon,
 	'steering-wheel': SteeringWheelIcon,
 	tag: TagIcon,
+	trash: TrashIcon,
 	user: UserIcon,
 	'user-circle': UserCircleIcon,
 	users: UsersIcon,

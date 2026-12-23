@@ -35,7 +35,13 @@ const entries: Entry[] = [
 	// 	})
 	// ),
 	{ path: '/terms', changefreq: 'yearly', priority: '0.3', lastmod: isoDate(termsPage.updated) },
-	{ path: '/privacy', changefreq: 'yearly', priority: '0.3', lastmod: isoDate(privacyPage.updated) }
+	{
+		path: '/privacy',
+		changefreq: 'yearly',
+		priority: '0.3',
+		lastmod: isoDate(privacyPage.updated)
+	},
+	{ path: '/delete-account', changefreq: 'yearly', priority: '0.3' }
 ];
 
 export const GET: RequestHandler = () => {

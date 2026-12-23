@@ -28,7 +28,8 @@
 				{ href: '/about', label: 'About us' },
 				// { href: '/blog', label: 'Blog' },
 				{ href: '/terms', label: 'Terms' },
-				{ href: '/privacy', label: 'Privacy' }
+				{ href: '/privacy', label: 'Privacy' },
+				{ href: '/delete-account', label: 'Delete your account' }
 			]
 		}
 	];
